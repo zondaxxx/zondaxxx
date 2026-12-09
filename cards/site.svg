@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="76" viewBox="0 0 440 76" role="img" aria-label="zondaxxx.github.io">
+  <defs>
+    <linearGradient id="m2-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060f17"/><stop offset="100%" stop-color="#0c1d2b"/></linearGradient>
+  </defs>
+  <rect width="440" height="76" rx="12" fill="url(#m2-bg)" stroke="#bae6fd" stroke-opacity="0.2"/>
+  <text x="18" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#f1f5f9">zondaxxx.github.io</text>
+  <text x="422" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#7fa1b8" text-anchor="end">webgl ↗</text>
+  <text x="18" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#9fb8cc">PS1-style Ghostface landing with dithering &amp; CRT overlay</text>
+</svg>
